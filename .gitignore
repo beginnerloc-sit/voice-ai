@@ -1,0 +1,10 @@
+.venv/
+.env
+data/
+__pycache__/
+install-torch.log
+media/*.wav
+frontend/node_modules/
+frontend/dist/
+media/*.mp4
+media/*.json
